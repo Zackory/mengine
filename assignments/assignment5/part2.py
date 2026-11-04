@@ -1,4 +1,3 @@
-from imp import lock_held
 import os
 import numpy as np
 import mengine as m
@@ -159,5 +158,6 @@ if __name__ == "__main__":
         friction = args.friction
     except:
         print("No testobj specified. Using sphere and frictionless as default.")
+        testobj = 'sphere'
         friction = False
     main(testobj, friction)
